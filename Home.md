@@ -17,9 +17,6 @@ Elina masterbating herself, with just one animation (blender action), it is inte
     "scenes": [
       {
         "victimAnimationId": "masterbate_touch_pussy_standing"
-      },
-      {
-        "victimAnimationId": "masterbate_touch_boobs_standing"
       }
     ]
   }
