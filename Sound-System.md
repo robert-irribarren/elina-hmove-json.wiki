@@ -1,7 +1,7 @@
 Step 1: Define the mood of victim
 reluctant
 enjoying
-extremely_enjoying
+fucked_silly
 
 If you do not define the mood (it will be based off the players orgasn bar %)
 
@@ -30,8 +30,8 @@ reluctant
 reluctant_gagged
 enjoying
 enjoying_gagged
-extremely_enjoying
-extremely enjoying_gagged
+fucked_silly
+fucked_silly_gagged
 dominating
 
 
