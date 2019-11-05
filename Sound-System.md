@@ -1,7 +1,8 @@
 Step 1: Define the mood of victim
-reluctant
-enjoying
-fucked_silly
+* reluctant
+* enjoying
+* fucked_silly
+* dominating
 
 If you do not define the mood (it will be based off the players orgasn bar %)
 
