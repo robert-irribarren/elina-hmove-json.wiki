@@ -168,7 +168,7 @@ NOTE: if you play with the speed I can not guarentee sound will line up properly
     "scenes": [
       {
         "replay":false,
-        "animationSpeed": 0.5
+        "animationSpeed": 0.5,
         "victimAnimationId": "bent_over_doggy_anal_entry_victim",
         "attackerAnimationIds":["bent_over_doggy_anal_entry_attacker"]
       },
@@ -180,7 +180,7 @@ NOTE: if you play with the speed I can not guarentee sound will line up properly
   }
 ```
 
-## sounds TODO document
+## sounds
 
 When you want sound effects peppered in lets give an example of spanking
 I added a resting animation to give the victim a break of spanking
