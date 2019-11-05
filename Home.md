@@ -215,4 +215,44 @@ I added a resting animation to give the victim a break of spanking
   }
 ```
 
+## Orgasm scene
+
+There can only be one orgasm scene where you make the characters go faster, the girl (or guy) then do a final impact and slowly pull out. It is played IMMEDIATELY during the SexyTime
+
+```json
+{
+    "moveName": "Reverse Spitroast Lying Down",
+    "victim": {
+      "reqParts": [
+        "penis"
+      ]
+    },
+    "attackers":[
+      {
+        "usingPart":"pussy",
+        "targetPart":"penis"
+      },
+      {
+        "usingPart":"pussy",
+        "targetPart":"mouth"
+      }
+    ],
+    "scenes": [
+      {
+        "victimAnimationId": "reverse_spitroast_lying_victim",
+        "attackerAnimationIds":[
+          "reverse_spitroast_lying_attacker1",
+          "reverse_spitroast_lying_attacker2"
+        ]
+      }
+    ],
+    "orgasmScene": {
+        "victimAnimationId": "reverse_spitroast_lying_victim_orgasm",
+        "attackerAnimationIds":[
+          "reverse_spitroast_lying_attacker1_orgasm",
+          "reverse_spitroast_lying_attacker2_orgasm"
+        ]
+      }
+  }
+```
 
