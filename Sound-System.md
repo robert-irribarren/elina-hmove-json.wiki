@@ -37,3 +37,52 @@ dominating
 
 Note, if the BPM is HIGH, i will only play short moans
 Note if the BPM is low, I will play longer moans
+
+
+## Example HMove with sounds
+
+Expectation: girl is spanked, then the guy slides the D in slowly and she is reluctant then she starts enjoying
+
+```json
+{
+    "moveName": "Spank To Slow Doggy Insertion",
+    "victim": {
+      "reqParts": [
+        "penis"
+      ]
+    },
+    "attackers":[
+      {
+        "usingPart":"pussy",
+        "targetPart":"penis"
+      }
+    ],
+    "scenes": [
+      {
+        "replay":false,
+        "victimAnimationId": "all_fours_getting_spanked_victim",
+        "attackerAnimationIds":[
+          "all_fours_getting_spanked_attacker"
+        ],
+        sounds:[{
+          soundId:"spank",
+          time: 0.3, //spank on the 30% frame of the current blend action anim
+          }, {
+          soundId:"pain",
+          time:0.32, //slightly later with a 50% chance of her yelping
+          probability: 0.5, // chance to play the sound <------- <------- 
+          }
+        ]
+
+      },
+      {
+        "victimAnimationId": "all_fours_getting_fucking_victim",
+        "attackerAnimationIds":[
+          "all_fours_getting_fucking_attacker"
+        ],
+        "victimMoodOverride":"silly", <------- <------- <------- 
+        "bpm":110   <------- <------- <------- 
+      }
+    ]
+  }
+```
