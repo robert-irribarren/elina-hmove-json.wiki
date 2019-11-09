@@ -3,6 +3,10 @@ Welcome to the elina-hmove-json wiki!
 Minimum Required Json for a move
 Elina masterbating herself, with just one animation (blender action), it is interruptable because at any time an enemy can grab her and start a different HMove
 
+
+List of parts:
+["ass","boobs","hand","mouth","penis","pussy","stomach"]
+
 ## Simple Example (attackerless)
 
 ```json
