@@ -5,7 +5,11 @@ Elina masterbating herself, with just one animation (blender action), it is inte
 
 
 List of parts:
-["ass","boobs","hand","mouth","penis","pussy","stomach"]
+["ass","flat","boobs","hand","mouth","penis","pussy","stomach"]
+
+How to restrict to sexes:
+"flat" -- only male
+"pussy" -- futa/female
 
 ## Simple Example (attackerless)
 
